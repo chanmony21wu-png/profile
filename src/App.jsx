@@ -7,7 +7,7 @@ const chips = ["C", "C++", "Python", "Django", "PHP", "JavaScript", "React", "Ta
 const skills = {
   Programming: [ "C++", "Python", "PHP", "JavaScript"],
   Frontend: ["HTML", "CSS", "Tailwind", "React"],
-  Backend: ["Django", "PHP", "Python","laravel"],
+  Backend: ["Django(basic)", "PHP", "Python","laravel"],
 };
 const projects = [
   { title: "shop&tuff", text: "Online store.", img: "/page.png", href: "https://web-liard-psi-28.vercel.app/" },
